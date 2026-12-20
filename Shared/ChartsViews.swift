@@ -2,7 +2,6 @@
 //  ChartsViews.swift
 //  ChemStats
 //
-//  Created by Christian Dominguez on 17/05/2021.
 //
 
 import SwiftUI

@@ -2,7 +2,6 @@
 //  MioleculeViewController.swift
 //  MioleculeViewController
 //
-//  Created by Christian Dominguez on 22/8/21.
 //
 
 import Foundation

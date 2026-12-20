@@ -2,7 +2,6 @@
 //  AtomModel.swift
 //  AtomModel
 //
-//  Created by Christian Dominguez on 20/8/21.
 //
 
 import Foundation

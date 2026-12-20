@@ -2,7 +2,6 @@
 //  Selection.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 9/8/22.
 //
 
 import ProteinKit

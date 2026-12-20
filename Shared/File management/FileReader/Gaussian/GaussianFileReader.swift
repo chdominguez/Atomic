@@ -2,7 +2,6 @@
 //  GaussianLOG.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 28/12/21.
 //
 
 import ProteinKit

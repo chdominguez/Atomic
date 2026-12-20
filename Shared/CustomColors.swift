@@ -2,7 +2,6 @@
 //  CustomColors.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 15/12/21.
 //
 
 import SwiftUI

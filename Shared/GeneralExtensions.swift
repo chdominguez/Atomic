@@ -2,7 +2,6 @@
 //  Extensions.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 5/1/22.
 //
 
 import CoreGraphics

@@ -2,7 +2,6 @@
 //  WindowManager.swift
 //  Atomic_macOS
 //
-//  Created by Christian Dominguez on 9/1/22.
 //
 
 import SwiftUI

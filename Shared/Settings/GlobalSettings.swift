@@ -2,7 +2,6 @@
 //  ColorSettings.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 11/4/22.
 //
 import ProteinKit
 import SwiftUI

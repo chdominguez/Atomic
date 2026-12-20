@@ -2,7 +2,6 @@
 //  Updater.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 19/9/22.
 //
 
 import SwiftUI

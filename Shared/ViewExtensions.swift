@@ -2,7 +2,6 @@
 //  CustomViewModifiers.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 9/12/21.
 //
 
 import SwiftUI

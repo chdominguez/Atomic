@@ -2,7 +2,6 @@
 //  ToolsBar.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 17/3/22.
 //
 
 import SwiftUI

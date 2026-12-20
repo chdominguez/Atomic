@@ -2,7 +2,6 @@
 //  ChartView.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 17/4/22.
 //
 
 import SwiftUI

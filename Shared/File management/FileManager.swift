@@ -2,7 +2,6 @@
 //  FileManager.swift
 //  FileManager
 //
-//  Created by Christian Dominguez on 16/8/21.
 //
 
 import UniformTypeIdentifiers

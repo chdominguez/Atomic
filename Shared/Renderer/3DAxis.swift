@@ -2,7 +2,6 @@
 //  3DCoordinates.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 5/9/22.
 //
 
 import Foundation

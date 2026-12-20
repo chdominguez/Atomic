@@ -2,7 +2,6 @@
 //  ElementTable.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 22/9/21.
 //
 
 import SwiftUI

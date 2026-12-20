@@ -2,7 +2,6 @@
 //  Appearance.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 31/8/22.
 //
 
 import SwiftUI

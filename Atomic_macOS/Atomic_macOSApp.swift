@@ -2,7 +2,6 @@
 //  Atomic_macOSApp.swift
 //  Atomic_macOS
 //
-//  Created by Christian Dominguez on 15/12/21.
 //
 
 import SwiftUI

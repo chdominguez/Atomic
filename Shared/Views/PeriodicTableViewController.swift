@@ -2,7 +2,6 @@
 //  PeriodicTableViewController.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 4/10/21.
 //
 
 import SwiftUI

@@ -2,7 +2,6 @@
 //  UsefulFunctions.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 8/4/22.
 //
 
 import SceneKit

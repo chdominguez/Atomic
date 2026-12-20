@@ -2,7 +2,6 @@
 //  GaussianGJFWriter.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 3/1/22.
 //
 
 import SceneKit

@@ -2,7 +2,6 @@
 //  ErrorManager.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 30/12/21.
 //
 
 import Foundation

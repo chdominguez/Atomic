@@ -2,7 +2,6 @@
 //  FileReader.swift
 //  FileReader
 //
-//  Created by Christian Dominguez on 20/8/21.
 //
 
 import ProteinKit

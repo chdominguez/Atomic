@@ -2,7 +2,6 @@
 //  AtomicApp.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 7/9/21.
 //
 
 import SwiftUI

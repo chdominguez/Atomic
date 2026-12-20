@@ -2,7 +2,6 @@
 //  PeriodicTable.swift
 //  PeriodicTable
 //
-//  Created by Christian Dominguez on 17/8/21.
 //
 
 import SwiftUI

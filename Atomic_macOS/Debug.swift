@@ -2,7 +2,6 @@
 //  Debug.swift
 //  Atomic_macos
 //
-//  Created by Christian Dominguez on 4/8/22.
 //
 
 import ProteinKit

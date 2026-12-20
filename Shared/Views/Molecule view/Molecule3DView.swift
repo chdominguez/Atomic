@@ -2,7 +2,6 @@
 //  Molecule3DView.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 23/12/21.
 //
 
 import SwiftUI

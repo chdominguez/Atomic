@@ -2,7 +2,6 @@
 //  UIToolbars_iPad.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 4/1/22.
 //
 
 import SwiftUI

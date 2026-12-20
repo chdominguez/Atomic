@@ -2,7 +2,6 @@
 //  ArrayAppStorage.swift
 //  Atomic
 //
-//  Created by Christian Dominguez on 23/8/22.
 //
 
 import SwiftUI
